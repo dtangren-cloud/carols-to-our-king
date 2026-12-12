@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carols to Our King — Program</title>
+<meta name="claude:search" content="A phone-friendly digital program for a Christmas music celebration titled Carols to Our King. Guests scroll through the running order of choirs, ensembles, soloists and a congregational hymn, with titles, composers, directors and accompaniment. It opens on an illustrated night sky with a bright star over a hillside town, set in deep navy with soft gold accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:dark;--sky:#16244A;--deep:#0E1830;--card:#1B2B54;--ink:#F6F1E4;--soft:#C9CFDF;--gold:#E6C87A;--line:rgba(230,200,122,.35)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 'EB Garamond',Georgia,serif;overflow-x:clip}
+h1,h2,.serif{font-family:'Cormorant Garamond',Georgia,serif}
+main{max-width:640px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:var(--sky);overflow:hidden;text-align:center;padding:calc(28px + env(safe-area-inset-top,0px)) 20px 0}
+.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:relative;padding:72px 0 150px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#F4E9CC;margin:0}
+.sub{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:22px;color:var(--gold);margin:6px 0 0}
+.hero h1{margin:10px 0 0;font-style:italic;font-weight:700;font-size:clamp(52px,15vw,84px);line-height:.95;color:#FBF8F1}
+.when{background:var(--deep);border-top:3px solid var(--gold);text-align:center;padding:24px 20px 8px}
+.when .d{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.when .t{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.1;margin-top:4px}
+.when .p{color:var(--soft);font-size:16px;margin-top:6px}
+</style>
+<header class="hero">
+  <svg class="scene" viewBox="0 0 528 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#F4E9CC">
+      <circle cx="38" cy="60" r="1.2"/><circle cx="92" cy="116" r="1.6"/><circle cx="58" cy="208" r="1"/><circle cx="140" cy="44" r="1"/>
+      <circle cx="30" cy="300" r="1.4"/><circle cx="110" cy="360" r="1"/><circle cx="74" cy="420" r="1.3"/><circle cx="160" cy="162" r="1.1"/>
+      <circle cx="470" cy="72" r="1.4"/><circle cx="420" cy="130" r="1"/><circle cx="496" cy="200" r="1.6"/><circle cx="386" cy="40" r="1.1"/>
+      <circle cx="500" cy="312" r="1.1"/><circle cx="440" cy="378" r="1.4"/><circle cx="478" cy="430" r="1"/><circle cx="372" cy="170" r="1"/>
+      <path d="M104 264 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2 z"/><path d="M430 262 l2.4 7 7 2.4 -7 2.4 -2.4 7 -2.4 -7 -7 -2.4 7 -2.4 z"/>
+    </g>
+    <circle cx="264" cy="70" r="52" fill="#F7E2A6" opacity=".10"/><circle cx="264" cy="70" r="38" fill="#F7E2A6" opacity=".14"/><circle cx="264" cy="70" r="24" fill="#F7E2A6" opacity=".2"/>
+    <path d="M264 34 L268.5 65.5 L300 70 L268.5 74.5 L264 106 L259.5 74.5 L228 70 L259.5 65.5 Z" fill="#F7E2A6"/>
+    <path d="M264 52 L266 68 L282 70 L266 72 L264 88 L262 72 L246 70 L262 68 Z" fill="#fff" opacity=".7"/>
+    <g fill="#E9D9AE" opacity=".7">
+      <g transform="translate(60 236)"><ellipse cx="0" cy="12" rx="5" ry="3.6" transform="rotate(-20 0 12)"/><rect x="3.6" y="-8" width="1.6" height="20"/><path d="M5.2 -8 q8 4 6 12 q0 -6 -6 -7 z"/></g>
+      <g transform="translate(456 300)"><ellipse cx="0" cy="12" rx="5" ry="3.6" transform="rotate(-20 0 12)"/><rect x="3.6" y="-8" width="1.6" height="20"/><path d="M5.2 -8 q8 4 6 12 q0 -6 -6 -7 z"/></g>
+    </g>
+    <path d="M0 570 C 90 532, 170 536, 250 558 S 420 526, 528 544 L528 640 L0 640 Z" fill="#26324C"/>
+    <g fill="#0A1224">
+      <rect x="318" y="526" width="18" height="84"/><rect x="338" y="518" width="22" height="92"/><path d="M338 518 a11 10 0 0 1 22 0 Z"/>
+      <rect x="362" y="532" width="16" height="78"/><rect x="380" y="512" width="10" height="98"/><path d="M380 512 l5 -10 l5 10 Z"/>
+      <rect x="392" y="528" width="24" height="82"/><path d="M392 528 a12 10 0 0 1 24 0 Z"/><rect x="418" y="536" width="14" height="74"/>
+    </g>
+    <g fill="#F7E2A6" opacity=".85"><rect x="344" y="532" width="3" height="4"/><rect x="398" y="538" width="3" height="4"/><rect x="366" y="540" width="3" height="4"/><rect x="324" y="536" width="3" height="4"/></g>
+    <path d="M0 604 C 120 570, 230 586, 300 600 S 450 580, 528 592 L528 640 L0 640 Z" fill="#0A1224"/>
+  </svg>
+  <div class="txt">
+    <p class="eyebrow">Springville Utah Kolob Stake</p>
+    <p class="sub">Christmas Music Celebration</p>
+    <h1>Carols to<br>Our King</h1>
+  </div>
+</header>
+<section class="when">
+  <div class="d">Sunday · December 13, 2026</div>
+  <div class="t">6:00 p.m.</div>
+  <div class="p">Kolob Stake Center · 1230 South 500 East, Springville</div>
+</section>
+
+<style>
+h2{font-weight:700;font-size:34px;line-height:1.05;margin:40px 0 14px;text-align:center}
+.leaders{margin:0;padding:16px 18px;background:var(--card);border-radius:12px;display:grid;gap:8px}
+.leaders div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
+.leaders dt{color:var(--gold);font-weight:600}
+.leaders dd{margin:0}
+.leaders .sub-h{display:block;margin-top:6px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.leaders .in{padding-left:14px}
+.leaders .gap{display:block;border-top:1px solid var(--line);margin-top:4px}
+.list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+.item{background:var(--card);border-radius:12px;padding:16px 18px}
+.grp{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.song{font-size:20px;font-weight:600;line-height:1.25;margin-top:6px}
+.song+.by{margin-top:1px}
+.by{font-style:italic;color:var(--soft);font-size:16px}
+.cr{font-size:15.5px;color:var(--soft);margin-top:2px}
+.by+.cr{margin-top:6px}
+.cr b{font-weight:500;color:var(--ink)}
+.piece+.piece{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.hymn{background:transparent;border:1.5px solid var(--gold);text-align:center}
+.hymn a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.hymn .note{color:var(--gold);font-style:italic;font-size:16px;margin-top:4px}
+</style>
+<main>
+  <h2>Program</h2>
+  <dl class="leaders">
+    <div><dt>Presiding</dt><dd>President Nathan Brinkerhoff</dd></div>
+    <div><dt>Conducting</dt><dd>President Derek Tangren</dd></div>
+    <div class="sub-h">Congregational</div>
+    <div class="in"><dt>Accompaniment</dt><dd>Aubrey Pressler</dd></div>
+    <div class="in"><dt>Music Leader</dt><dd>Andrew Pontious</dd></div>
+    <div class="gap"></div>
+    <div><dt>Opening Prayer</dt><dd>By Invitation</dd></div>
+    <div><dt>Closing Prayer</dt><dd>By Invitation</dd></div>
+  </dl>
+
+  <ol class="list">
+    <li class="item">
+      <div class="grp">Stake Primary Choir</div>
+      <div class="song">“Christmas Bells”</div><div class="by">A. Laurence Lyon</div>
+      <div class="song">“Star Bright”</div><div class="by">Lorin F. Wheelwright</div>
+      <div class="song">“Still, Still, Still”</div><div class="by">arr. Jed Jones</div>
+      <div class="cr">Choir Director: <b>Christine Hale</b></div><div class="cr">Accompaniment: <b>Nikki Hanks</b></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 5th Ward Choir</div>
+      <div class="piece"><div class="song">“Shine for Me Again, Star of Bethlehem”</div><div class="by">Daniel Carter</div>
+      <div class="cr">Choir Director: <b>Nellie Watkins</b></div><div class="cr">Accompaniment: <b>Kathryn Crandall</b></div></div>
+      <div class="piece"><div class="song">“Were You There on That Christmas Night?”</div><div class="by">Natalie Sleeth</div>
+      <div class="cr">Choir Director: <b>Nellie Watkins</b></div><div class="cr">Accompaniment: <b>Kathryn Crandall</b></div></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 7th Ward Choir</div>
+      <div class="song">“Lo, How a Rose E’er Blooming”</div>
+      <div class="by">Traditional German Melody, harm. Michael Praetorius · trans. Theodore Baker</div>
+      <div class="cr">Choir Director: <b>Daxson Hale</b></div><div class="cr">Accompaniment: <b>Amber Reed</b></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 2nd Ward Choir</div>
+      <div class="song">“It Came Upon a Midnight Clear”</div><div class="by">Edmund H. Sears &amp; Richard S. Willis</div>
+      <div class="cr">Choir Director: <b>Andrew Pontious</b></div><div class="cr">Accompaniment: <b>Aubrey Pressler</b></div>
+    </li>
+    <li class="item hymn">
+      <div class="grp">Congregational Hymn</div>
+      <div class="song">“<a href="https://www.churchofjesuschrist.org/study/manual/hymns/the-first-noel?lang=eng">The First Noel</a>”</div>
+      <div class="by">Hymn #213</div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 10th Ward Choir</div>
+      <div class="piece"><div class="song">“Once in Royal David’s City”</div><div class="by">Cecil Frances Alexander &amp; Henry J. Gauntlett</div>
+      <div class="cr">Choir Director: <b>Tanya Gheen</b></div><div class="cr">Accompaniment: <b>Joyce Bailey</b></div></div>
+      <div class="piece"><div class="song">“The Gift of Love”</div><div class="by">arr. Hal H. Hopson</div>
+      <div class="cr">Choir Director: <b>Tanya Gheen</b></div><div class="cr">Accompaniment: <b>Kristen Shumway</b></div></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 1st Ward Choir</div>
+      <div class="song">“Stars Were Gleaming”</div><div class="by">Nancy Byrd Turner &amp; Darwin Wolford</div>
+      <div class="cr">Choir Director: <b>Rebecca Hill</b></div><div class="cr">Accompaniment: <b>Allie Duzett</b></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 4th Ward · Quartet</div>
+      <div class="song">“Shine for Me Again, Star of Bethlehem”</div><div class="by">Daniel Carter</div>
+      <div class="cr">Vocals: <b>Cory Boorman, Shane Esplin, Jennifer Eichelberger &amp; Brandon Chapman</b></div>
+      <div class="cr">Accompaniment: <b>Kathy Bird</b></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 4th Ward · Solo</div>
+      <div class="song">“I Stand All Amazed”</div><div class="by">Charles H. Gabriel</div>
+      <div class="cr">Soloist: <b>Tamara McKay</b></div><div class="cr">Sign Language: <b>Christina Borrowman</b></div>
+      <div class="cr">Accompaniment: <b>Beth Crandall</b></div>
+    </li>
+    <li class="item">
+      <div class="grp">Kolob 6th Ward Choir</div>
+      <div class="song">“Still, Still, Still”</div><div class="by">Traditional Austrian Folk Song, arr. Norman Luboff</div>
+      <div class="cr">Soloist: <b>Erin Ross</b></div>
+      <div class="cr">Choir Director: <b>Marianne Hales</b></div><div class="cr">Accompaniment: <b>Ramona Swapp</b></div>
+    </li>
+    <li class="item">
+      <div class="grp">Stake Combined Choir</div>
+      <div class="piece"><div class="song">“Angels Are Making Their Rounds”</div><div class="by">Pepper Choplin</div>
+      <div class="cr">Choir Director: <b>Lynette Squire</b></div><div class="cr">Accompaniment: <b>Kristen Shumway</b></div></div>
+      <div class="piece"><div class="song">“Hallelujah Chorus”</div><div class="by">George Frideric Handel</div>
+      <div class="cr">Choir Director: <b>Lynette Squire</b></div><div class="cr">Accompaniment: <b>Allison Clark</b></div></div>
+    </li>
+  </ol>
+</main>
+
+<style>
+.close{text-align:center;padding:48px 20px calc(48px + env(safe-area-inset-bottom,0px));max-width:640px;margin:0 auto}
+.close blockquote{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:26px;line-height:1.3}
+.close .ref{margin-top:8px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.close .thanks{color:var(--soft);margin:28px auto 0;max-width:30em}
+.close .treat{margin:22px auto 0;padding:14px 18px;border:1.5px solid var(--gold);border-radius:12px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:21px;color:var(--gold);max-width:26em}
+.close .stake{margin-top:32px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+</style>
+<footer class="close">
+  <blockquote>“Glory to God in the highest, and on earth peace, good will toward men.”</blockquote>
+  <div class="ref">Luke 2:14</div>
+  <p class="thanks">With gratitude to every singer, accompanist and choir director who shared their talents and time to celebrate the birth of our Savior.</p>
+  <p class="treat">Please join us for light refreshments following the program.</p>
+  <div class="stake">Springville Utah Kolob Stake</div>
+</footer>
+</body>
+</html>
